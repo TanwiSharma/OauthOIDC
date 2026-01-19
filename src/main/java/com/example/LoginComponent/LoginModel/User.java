@@ -12,6 +12,13 @@ public class User {
     @GeneratedValue (strategy = GenerationType.IDENTITY)
     private Long userId;
 
+    public User(Long userId, String fName, String lName, String location) {
+        this.userId = userId;
+        this.fName = fName;
+        this.lName = lName;
+        this.location = location;
+    }
+
     public String getfName() {
         return fName;
     }
